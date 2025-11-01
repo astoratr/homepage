@@ -1,0 +1,51 @@
+section{
+  top: 0;
+  padding: 10px 5px;
+  font-family: Arial, Helvetica, sans-serif;
+  height: fit-content;
+  opacity: 1;
+  align-items: start;
+  justify-content: start;
+}
+.tel,
+.mail,
+.whatsapp,
+.website,
+.facebook,
+.tiktok{
+  width: 100%;
+  height: 30px;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+.tel:hover,
+.mail:hover,
+.whatsapp:hover,
+.website:hover,
+.facebook:hover,
+.tiktok:hover{
+  background-color: rgb(235, 235, 235);
+}
+.contacts{
+  display: flex;
+  justify-content: start;
+  align-items: start;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+}
+a{
+  width: 100%;
+}
+.welcome{
+  font-size: 1.2rem;
+}
+.choose{
+  line-height: 25px;
+}
+footer{
+  width: 100%;
+}
